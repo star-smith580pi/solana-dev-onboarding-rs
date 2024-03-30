@@ -5,7 +5,7 @@ seeds = false
 skip-lint = false
 
 [programs.localnet]
-transfer_hooks_counter = "6G2DEXFp5sBkxvWop8X4k3gkKmYAcNTc8yfC5yTLFxR8"
+transfer_hooks_counter = "9C2a1SB4cvSWQaYfV4cAHY6QkoGqHSoLZ4UdEQZqh2Jq"
 
 [registry]
 url = "https://api.apr.dev"
